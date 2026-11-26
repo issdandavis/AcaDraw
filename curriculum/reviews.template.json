@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "dataset_id": "acadraw_science_diagrams_v1",
+  "items": {
+    "bio_plant_cell_01": {
+      "image": "bio_plant_cell_01.png",
+      "source_url": "",
+      "generated_at": "",
+      "output_license_basis": "",
+      "training_use_authorized": false,
+      "visual_review": {
+        "status": "pending",
+        "reviewer": "",
+        "notes": "Check every label endpoint and reject invented or misplaced structures. Copy this object for each reviewed item."
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Generated or downloaded scientific images stay local until their rights are reviewed.
+assets/

@@ -2,6 +2,19 @@
 
 > **Create Scientific Illustrations in Seconds**
 
+## Clay vision curriculum builder
+
+This repository now also contains an offline, provenance-gated path for turning reviewed scientific drawings into multimodal training records for Clay. It creates caption, scene-graph, and visual-question examples; keeps concept families in disjoint splits; detects duplicate images; records hashes; and can attach receipts from Clay's executable Six Sacred Tongues gateway.
+
+The seed curriculum intentionally starts with training authorization set to `false`. A prompt is not pixel ground truth, and the current AcaDraw terms do not explicitly grant model-training rights for generated output. Nothing enters a Clay training split until a human approves the actual diagram and the output license is recorded.
+
+```powershell
+python -m acadraw_clay_vision.cli check --spec curriculum/science_diagrams_v1.json
+python -m acadraw_clay_vision.cli plan --spec curriculum/science_diagrams_v1.json --out build/generation_queue.jsonl
+```
+
+See [the Clay vision curriculum contract](docs/CLAY_VISION_CURRICULUM.md) for the build command, review schema, Tongues bridge, and controlled training protocol.
+
 This is the official issue repository for AcaDraw. Use this repository to report bugs, request features, ask questions, and provide feedback about [AcaDraw](https://www.acadraw.com).
 
 ## 🌐 Official Website

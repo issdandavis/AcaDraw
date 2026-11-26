@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "dataset_id": "acadraw_science_diagrams_v1",
+  "rights": {
+    "provider": "AcaDraw",
+    "terms_url": "https://www.acadraw.com/terms",
+    "generated_output_license": "UNVERIFIED: AcaDraw terms retain user input rights but do not explicitly grant model-training rights for generated outputs",
+    "license_status": "unverified",
+    "training_use_authorized": false
+  },
+  "items": [
+    {
+      "id": "bio_plant_cell_01",
+      "family": "biology.cell.plant",
+      "split": "train",
+      "prompt": "Create a clean textbook cross-section of a plant cell. Clearly label the cell wall, cell membrane, nucleus, central vacuole, chloroplasts, mitochondria, cytoplasm, and Golgi apparatus. Use arrows that terminate on the correct structures and no decorative objects.",
+      "target": {
+        "canonical_caption": "A labeled plant-cell cross-section with a rigid cell wall outside the cell membrane, a nucleus, a large central vacuole, chloroplasts, mitochondria, cytoplasm, and Golgi apparatus.",
+        "entities": ["cell wall", "cell membrane", "nucleus", "central vacuole", "chloroplast", "mitochondrion", "cytoplasm", "Golgi apparatus"],
+        "relations": ["cell wall surrounds cell membrane", "central vacuole occupies the cell interior", "organelles lie within cytoplasm"]
+      },
+      "questions": [
+        {"question": "Which labeled structure is outside the cell membrane?", "answer": "The cell wall."},
+        {"question": "Which organelle should occupy most of the plant cell's interior?", "answer": "The central vacuole."}
+      ]
+    },
+    {
+      "id": "bio_photosynthesis_01",
+      "family": "biology.photosynthesis.flow",
+      "split": "train",
+      "prompt": "Draw a scientifically accurate photosynthesis flow diagram showing sunlight and carbon dioxide entering a green leaf, water arriving from roots, and glucose and oxygen as outputs. Use directed arrows and label every input and output.",
+      "target": {
+        "canonical_caption": "A directed photosynthesis diagram in which sunlight, carbon dioxide, and water enter the plant process and glucose and oxygen leave it.",
+        "entities": ["sunlight", "carbon dioxide", "water", "leaf", "glucose", "oxygen"],
+        "relations": ["sunlight enters leaf", "carbon dioxide enters leaf", "water enters leaf", "leaf produces glucose", "leaf releases oxygen"]
+      },
+      "questions": [
+        {"question": "Name the two material inputs shown entering photosynthesis.", "answer": "Carbon dioxide and water."},
+        {"question": "Which gas is shown leaving the process?", "answer": "Oxygen."}
+      ]
+    },
+    {
+      "id": "chem_water_geometry_01",
+      "family": "chemistry.molecular.geometry",
+      "split": "train",
+      "prompt": "Create a ball-and-stick diagram of one water molecule with a central oxygen atom, two hydrogen atoms, two O-H bonds, two lone-pair regions, and a labeled bond angle of approximately 104.5 degrees. Do not depict a linear molecule.",
+      "target": {
+        "canonical_caption": "A bent water molecule with oxygen at the center, two O-H bonds, two lone-pair regions, and an H-O-H angle near 104.5 degrees.",
+        "entities": ["oxygen atom", "hydrogen atom left", "hydrogen atom right", "O-H bond left", "O-H bond right", "lone pair region one", "lone pair region two"],
+        "relations": ["oxygen bonds to hydrogen left", "oxygen bonds to hydrogen right", "H-O-H angle is approximately 104.5 degrees"]
+      },
+      "questions": [
+        {"question": "Is the illustrated molecule linear or bent?", "answer": "Bent."},
+        {"question": "What approximate angle is labeled between the O-H bonds?", "answer": "104.5 degrees."}
+      ]
+    },
+    {
+      "id": "phys_series_circuit_01",
+      "family": "physics.circuit.topology",
+      "split": "train",
+      "prompt": "Draw a simple closed series circuit using standard symbols: one battery, one switch in the closed position, two lamps in series, and connecting wires. Label components and add a single current-direction arrow around the loop.",
+      "target": {
+        "canonical_caption": "A single closed electrical loop containing a battery, a closed switch, and two lamps connected in series, with current direction marked.",
+        "entities": ["battery", "closed switch", "lamp one", "lamp two", "wire loop", "current arrow"],
+        "relations": ["battery connects to closed switch", "closed switch connects to lamp one", "lamp one connects to lamp two", "lamp two connects to battery"]
+      },
+      "questions": [
+        {"question": "How many distinct current paths are visible?", "answer": "One."},
+        {"question": "Are the two lamps connected in series or parallel?", "answer": "In series."}
+      ]
+    },
+    {
+      "id": "earth_water_cycle_01",
+      "family": "earth.water_cycle",
+      "split": "train",
+      "prompt": "Create a labeled water-cycle diagram containing ocean, Sun, evaporation, cloud condensation, precipitation over land, surface runoff, infiltration, groundwater flow, and return to the ocean. Use directional arrows for every transfer.",
+      "target": {
+        "canonical_caption": "A closed water-cycle diagram showing evaporation, condensation, precipitation, runoff, infiltration, groundwater flow, and return to the ocean.",
+        "entities": ["ocean", "Sun", "evaporation", "cloud", "precipitation", "surface runoff", "infiltration", "groundwater"],
+        "relations": ["Sun drives evaporation", "evaporation rises toward cloud", "cloud produces precipitation", "surface runoff returns water to ocean", "groundwater flows toward ocean"]
+      },
+      "questions": [
+        {"question": "Which process moves surface water into the atmosphere?", "answer": "Evaporation."},
+        {"question": "Which two depicted paths return water toward the ocean?", "answer": "Surface runoff and groundwater flow."}
+      ]
+    },
+    {
+      "id": "math_slope_graph_01",
+      "family": "mathematics.coordinate_geometry",
+      "split": "train",
+      "prompt": "Draw an x-y coordinate plane with a straight line passing through labeled points (1,2) and (4,8). Show a rise triangle of 6 units and a run of 3 units, then label the slope m = 2. Keep axes and tick marks readable.",
+      "target": {
+        "canonical_caption": "A coordinate graph of the line through (1,2) and (4,8), with rise 6, run 3, and slope 2 labeled.",
+        "entities": ["x-axis", "y-axis", "point (1,2)", "point (4,8)", "line", "rise 6", "run 3", "slope m=2"],
+        "relations": ["line passes through point (1,2)", "line passes through point (4,8)", "rise divided by run equals 2"]
+      },
+      "questions": [
+        {"question": "What rise and run are shown?", "answer": "A rise of 6 and a run of 3."},
+        {"question": "What is the labeled slope?", "answer": "2."}
+      ]
+    },
+    {
+      "id": "bio_mitosis_01",
+      "family": "biology.cell_division.sequence",
+      "split": "validation",
+      "prompt": "Create a left-to-right sequence diagram of mitosis with five distinct panels labeled prophase, metaphase, anaphase, telophase, and cytokinesis. Depict chromosomes and spindle fibers accurately enough to distinguish each stage.",
+      "target": {
+        "canonical_caption": "A five-panel mitosis sequence ordered prophase, metaphase, anaphase, telophase, and cytokinesis, with chromosome positions distinguishing the stages.",
+        "entities": ["prophase panel", "metaphase panel", "anaphase panel", "telophase panel", "cytokinesis panel", "chromosomes", "spindle fibers"],
+        "relations": ["prophase precedes metaphase", "metaphase precedes anaphase", "anaphase precedes telophase", "telophase precedes cytokinesis"]
+      },
+      "questions": [
+        {"question": "Which stage is shown immediately after metaphase?", "answer": "Anaphase."},
+        {"question": "In which stage are sister chromatids shown separating?", "answer": "Anaphase."}
+      ]
+    },
+    {
+      "id": "phys_reflection_01",
+      "family": "physics.optics.ray_geometry",
+      "split": "validation",
+      "prompt": "Draw a ray diagram for reflection from a flat horizontal mirror. Include the incident ray, reflected ray, normal at the point of incidence, angle of incidence, and angle of reflection. Make the two angles visibly equal and measure them from the normal.",
+      "target": {
+        "canonical_caption": "A flat-mirror ray diagram with incident and reflected rays symmetric about the normal and equal angles measured from the normal.",
+        "entities": ["flat mirror", "incident ray", "reflected ray", "normal", "point of incidence", "angle of incidence", "angle of reflection"],
+        "relations": ["normal is perpendicular to mirror", "incident ray meets point of incidence", "reflected ray leaves point of incidence", "angle of incidence equals angle of reflection"]
+      },
+      "questions": [
+        {"question": "From which line are both angles measured?", "answer": "The normal."},
+        {"question": "How do the two labeled angles compare?", "answer": "They are equal."}
+      ]
+    },
+    {
+      "id": "chem_energy_profile_01",
+      "family": "chemistry.reaction_energy",
+      "split": "test",
+      "prompt": "Create a reaction-coordinate energy diagram for an exothermic reaction. Label reactants, products, transition state, activation energy, and negative enthalpy change. Place products lower in energy than reactants.",
+      "target": {
+        "canonical_caption": "An exothermic reaction-energy profile whose products lie below reactants, with transition state, activation energy, and negative enthalpy change labeled.",
+        "entities": ["energy axis", "reaction coordinate axis", "reactants", "products", "transition state", "activation energy", "enthalpy change"],
+        "relations": ["transition state lies above reactants", "products lie below reactants", "enthalpy change is negative"]
+      },
+      "questions": [
+        {"question": "Are the products higher or lower in energy than the reactants?", "answer": "Lower."},
+        {"question": "Is the labeled enthalpy change positive or negative?", "answer": "Negative."}
+      ]
+    },
+    {
+      "id": "eco_food_web_01",
+      "family": "ecology.directed_network",
+      "split": "test",
+      "prompt": "Draw a small grassland food web with Sun, grass, grasshopper, rabbit, frog, snake, hawk, fungi, and bacteria. Direct every arrow from energy source or food toward the consumer and include decomposition returning nutrients to grass.",
+      "target": {
+        "canonical_caption": "A directed grassland food web linking sunlight to grass, herbivores to predators, and organisms to decomposers that return nutrients to producers.",
+        "entities": ["Sun", "grass", "grasshopper", "rabbit", "frog", "snake", "hawk", "fungi", "bacteria"],
+        "relations": ["Sun supplies energy to grass", "grass supplies energy to grasshopper", "grass supplies energy to rabbit", "grasshopper supplies energy to frog", "frog supplies energy to snake", "snake supplies energy to hawk", "decomposers return nutrients to grass"]
+      },
+      "questions": [
+        {"question": "What do the arrows represent?", "answer": "The direction of energy transfer from source or food to consumer."},
+        {"question": "Which organisms are shown as decomposers?", "answer": "Fungi and bacteria."}
+      ]
+    }
+  ]
+}
